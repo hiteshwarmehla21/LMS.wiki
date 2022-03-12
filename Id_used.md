@@ -1,0 +1,14 @@
+<table>
+  <tr>
+    <th>S.No</th>
+    <th>Table</th>
+    <th>Version</th>
+    <th>Author</th>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>Flyway</td>
+    <td>0.1</td>
+    <td>Hiteshwar</td>
+  </tr>
+</table>
